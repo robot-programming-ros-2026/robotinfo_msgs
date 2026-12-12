@@ -4,7 +4,7 @@
   <version>0.0.1</version>
   <description>Custom message and services of the Purple Dodger game</description>
 
-  <maintainer email="alumno@example.com">Group Robot Programming</maintainer>
+  <maintainer email="100551078@alumnos.uc3m.es">Group Robot Programming</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>catkin</buildtool_depend>
